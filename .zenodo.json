@@ -1,0 +1,13 @@
+{
+  "upload_type": "dataset",
+  "title": "萬見の調査データ(相場と料金の集計)",
+  "description": "<p>萬見(よろずみ、https://yorozumi.com)の編集部が、公開情報から数えた相場と料金の調査データです。調査ごとに、区分別の最小・中央・最大の値(円)と件数を CSV で、調査日・数え方・限界・収集元を目録(catalog.json)で記録しています。正本は https://yorozumi.com/data/ です。</p><p>Aggregated price surveys compiled by the Yorozumi editorial team (Japan) from publicly available information: min / median / max in Japanese yen and sample count per category, with survey dates, methods, limitations and sources.</p>",
+  "creators": [{ "name": "萬見編集部(株式会社ZENOVA)" }],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "jpn",
+  "keywords": ["相場", "料金", "買取", "不用品回収", "遺品整理", "オープンデータ", "Japan", "price survey"],
+  "related_identifiers": [
+    { "identifier": "https://yorozumi.com/data/", "relation": "isDerivedFrom", "resource_type": "dataset" }
+  ]
+}
