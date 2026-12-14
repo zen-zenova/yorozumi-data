@@ -37,11 +37,11 @@
 
 ## 出典の書き方
 
-> 出典: 萬見(yorozumi.com)「調査の名前」(調査日)https://yorozumi.com/data/<id>/
+> 出典: 萬見(yorozumi.com)https://yorozumi.com/data/<id>/、確認した年月、件数
 
 例:
 
-> 出典: 萬見(yorozumi.com)「粗大ごみの手数料(9つの市と区の公式サイト)」(2026-10-02 調査)https://yorozumi.com/data/2026-10-sodaigomi/
+> 出典: 萬見(yorozumi.com)https://yorozumi.com/data/2026-10-sodaigomi/、2026年10月確認、9件
 
 ## 更新
 
