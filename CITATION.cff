@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "このデータを使うときは、下の形で出典を書いてください。"
+type: dataset
+title: "萬見の調査データ"
+abstract: "萬見(yorozumi.com)の編集部が、公開情報から数えた相場と料金の調査データ。調査ごとに、区分別の最小・中央・最大の値(円)と件数、調査日、数え方、収集元を記録している。"
+authors:
+  - name: "萬見編集部(株式会社ZENOVA)"
+    website: "https://yorozumi.com/about/"
+url: "https://yorozumi.com/data/"
+repository-code: "https://github.com/zen-zenova/yorozumi-data"
+license: CC-BY-4.0
+version: "2026.12"
+date-released: "2026-12-14"
+keywords:
+  - 相場
+  - 料金
+  - 買取
+  - 不用品回収
+  - 遺品整理
+  - オープンデータ
