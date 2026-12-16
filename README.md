@@ -5,6 +5,7 @@
 
 - 正本: https://yorozumi.com/data/ (1 本ごとのページに、収集元・数え方・限界を書いています)
 - 本数: 28 本・1,211 行(2026-12-14 時点)
+- 固定の番号(DOI): [10.5281/zenodo.25266607](https://doi.org/10.5281/zenodo.25266607)(全部の版をまとめる番号。Zenodo に版ごとに残しています)
 - 条件: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)(出典を書けば、商用も含めて使えます)
 - 運営: 株式会社ZENOVA(奈良県奈良市)
 
@@ -55,4 +56,4 @@
 
 ## About (English)
 
-Yorozumi (萬見, https://yorozumi.com) is a Japanese directory of local service providers with sourced public information and user reviews. This repository holds the aggregated price surveys compiled by the Yorozumi editorial team from publicly available information: one CSV per survey (min / median / max in Japanese yen and sample count per category), plus a catalog with survey dates, methods, limitations and sources. Licensed under CC BY 4.0. Please cite as "Yorozumi (yorozumi.com)" with the URL of the survey page.
+Yorozumi (萬見, https://yorozumi.com) is a Japanese directory of local service providers with sourced public information and user reviews. This repository holds the aggregated price surveys compiled by the Yorozumi editorial team from publicly available information: one CSV per survey (min / median / max in Japanese yen and sample count per category), plus a catalog with survey dates, methods, limitations and sources. Licensed under CC BY 4.0. Please cite as "Yorozumi (yorozumi.com)" with the URL of the survey page. DOI (all versions): https://doi.org/10.5281/zenodo.25266607
